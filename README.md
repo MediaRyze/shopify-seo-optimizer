@@ -12,7 +12,7 @@ This plugin is independent of Shopify and Google. They do not make, sponsor or e
 2. Give your AI assistant something to work with. Each of these is enough for a first result:
    - **Pasted text:** the text of one product and what customers ask about it.
    - **Files:** the product export from your Shopify admin, or the Performance export from Google Search Console.
-   - **A connector:** an MCP connector that reads your store or Search Console, set up in your AI app. This is optional.
+   - **Live data:** the plugin includes a connector to Ryze. Open the connector settings of your AI app, sign in to `ryze`, and connect your Shopify store and Google Search Console. This is optional and needs a Ryze account with an active plan or trial. Another MCP connector that reads the same data works too.
 3. Ask one of the questions below. If something is missing, the skill asks for it in one message.
 
 New to SEO? Start with the store audit. It tells you which of the other skills to use next.
@@ -53,11 +53,36 @@ New to SEO? Start with the store audit. It tells you which of the other skills t
 
 Leave out names and contact data of customers. No skill needs them.
 
+## About the included connector
+
+The plugin includes one remote server, `https://tools.get-ryze.ai/mcp`. It is run by Ryze. Ryze is our own product and has paid plans. You do not need it to use the skills.
+
+When you use live data for the first time, your AI app asks you to sign in to Ryze and choose a workspace. You never paste a password or API key into the chat. The assistant then sends requests to the server, and the server reads from the accounts you connected in Ryze.
+
+**For this plugin the server can:**
+
+- read products, collections, blog articles and pages of your store, with their search titles and descriptions;
+- read Search Console reports and inspect single addresses;
+- after your approval, save search titles and descriptions of products, collections, pages and articles, product descriptions, and article texts.
+
+**By hand in the Shopify admin:** texts on collection pages, new collections, archiving products, redirects, changes of an address, and everything in the theme.
+
+Other plugins use the same server, so it has more tools than this plugin needs. The assistant can see them after you sign in. They work only on platforms you connected:
+
+- **Read:** campaigns, spend and results from Google Ads, Meta Ads, Microsoft Ads, TikTok Ads and LinkedIn Ads; ads in the public Meta Ad Library; Google Analytics 4 reports; Google Drive files and sheets; order totals of a Shopify store; WordPress posts and pages.
+- **Change ads:** turn campaigns, ad groups, ads and keywords on or off, change budgets and bids, add keywords, create and edit Google search ads, add images and texts to Google Ads, and apply or dismiss Google Ads recommendations.
+- **Spend money:** turning on a campaign or raising a budget spends money on your ad account. The server can also launch and change campaigns that Ryze manages for you. They spend your ad budget and carry a Ryze fee. It can approve, reject or undo changes that Ryze suggests.
+- **Publish and edit:** create, edit and publish WordPress posts and pages, submit a sitemap to Search Console, and create or edit Google Docs and Sheets.
+- **Delete:** delete or archive campaigns, ad groups and ads on Meta, TikTok and LinkedIn, remove keywords and assets, move WordPress posts and pages to the trash, and delete sitemaps and scheduled reports. Some of these cannot be undone.
+- **Schedule and connect:** create tasks that Ryze runs on its own and emails the result, and create a one-time link that connects another platform to your workspace.
+
+It has no tools that control a web browser. The skills in this plugin use only the Shopify and Search Console part. In the settings of the connector you can block the tools you do not want, or have your assistant ask before it uses them.
+
 ## Stay in control
 
-The plugin is only text. It has no connector, no script and no access to your store.
+The plugin consists of text instructions and the address of the included connector. It has no scripts and no hooks. It can reach your store only after you sign in to a connector and connect the store there.
 
-If you use a connector that can write, some skills can save a text, create a collection, archive a duplicate product or add a redirect. They show you exactly what will change and wait for your yes. They work on one item after another and read it back. The web address of a page is not changed without a redirect from the old one.
+If your connector can write, some skills can save a text. With a connector that has these functions, they can also create a collection, archive a duplicate product or add a redirect. They show you exactly what will change and wait for your yes. They work on one item after another and read it back. The web address of a page is not changed without a redirect from the old one.
 
 These are instructions and not a technical lock. To be sure, give your connector permission to read only, and paste approved texts yourself.
 
@@ -67,7 +92,8 @@ The plugin cannot say in advance what a change will bring. It does not check spe
 
 ## If something does not work
 
-- **The assistant does not see your store:** check that the connector is signed in and belongs to the right store. Or add an export.
+- **The assistant does not see your store:** check that the connector is signed in and that the right store is connected. Or add an export.
+- **The connector says that a plan is needed:** live data through Ryze needs an active plan or trial. The skills also work with exports and pasted text.
 - **Collections are missing:** the product export of Shopify does not contain them. Paste the list of your collections.
 - **The numbers look too low:** the newest days in Search Console are often incomplete, and long tables can be cut. Ask for products and collections separately.
 - **A text was not saved:** many connectors only read. Copy the text into the product or collection in your Shopify admin.
@@ -75,7 +101,7 @@ The plugin cannot say in advance what a change will bring. It does not check spe
 
 ## Privacy and support
 
-The plugin collects nothing and sends nothing. Read [PRIVACY.md](PRIVACY.md) for details. For questions or problems use the Issues tab of this repository.
+The plugin itself collects nothing. With live data through the included connector, Ryze handles your data under its [privacy policy](https://www.get-ryze.ai/privacy) and [terms](https://www.get-ryze.ai/terms-of-use). Read [PRIVACY.md](PRIVACY.md) for details. For questions or problems use the Issues tab of this repository.
 
 ## License
 

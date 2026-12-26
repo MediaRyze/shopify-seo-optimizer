@@ -1,15 +1,16 @@
 {
   "name": "shopify-seo-optimizer",
   "displayName": "Shopify SEO Optimizer - Ryze",
-  "version": "1.0.0",
-  "description": "Seven skills for the SEO of a Shopify store: a store audit with a repair list, page titles and meta descriptions, product descriptions from confirmed facts, collection pages, duplicate pages, a blog plan and a review of your Google Search Console numbers. Works with a Shopify product export, pasted text or a connector you already use. Old and new texts stand side by side, and nothing in your Shopify store is changed or published without your approval.",
+  "version": "1.1.0",
+  "description": "Seven skills for the SEO of a Shopify store: an audit with a repair list, page titles and meta descriptions, product descriptions from confirmed facts, collection pages, duplicate pages, a blog plan and a review of Google Search Console numbers. Reads live Shopify and Search Console data through the included Ryze connector (Ryze plan or trial needed), or works with exports and pasted text. Nothing in your Shopify store is changed without your approval.",
   "author": {
     "name": "MediaRyze",
     "url": "https://github.com/MediaRyze"
   },
   "homepage": "https://github.com/MediaRyze/shopify-seo-optimizer",
   "repository": "https://github.com/MediaRyze/shopify-seo-optimizer",
-  "privacyPolicyUrl": "https://github.com/MediaRyze/shopify-seo-optimizer/blob/main/PRIVACY.md",
+  "privacyPolicyUrl": "https://www.get-ryze.ai/privacy",
+  "termsOfServiceUrl": "https://www.get-ryze.ai/terms-of-use",
   "supportUrl": "https://github.com/MediaRyze/shopify-seo-optimizer/issues",
   "documentationUrl": "https://github.com/MediaRyze/shopify-seo-optimizer#readme",
   "license": "MIT",
@@ -23,5 +24,11 @@
     "duplicate-content",
     "search-console"
   ],
-  "skills": "./skills"
+  "skills": "./skills",
+  "mcpServers": {
+    "ryze": {
+      "type": "http",
+      "url": "https://tools.get-ryze.ai/mcp"
+    }
+  }
 }
