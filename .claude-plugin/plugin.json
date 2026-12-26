@@ -1,0 +1,27 @@
+{
+  "name": "shopify-seo-optimizer",
+  "displayName": "Shopify SEO Optimizer - Ryze",
+  "version": "1.0.0",
+  "description": "Seven skills for the SEO of a Shopify store: a store audit with a repair list, page titles and meta descriptions, product descriptions from confirmed facts, collection pages, duplicate pages, a blog plan and a review of your Google Search Console numbers. Works with a Shopify product export, pasted text or a connector you already use. Old and new texts stand side by side, and nothing in your Shopify store is changed or published without your approval.",
+  "author": {
+    "name": "MediaRyze",
+    "url": "https://github.com/MediaRyze"
+  },
+  "homepage": "https://github.com/MediaRyze/shopify-seo-optimizer",
+  "repository": "https://github.com/MediaRyze/shopify-seo-optimizer",
+  "privacyPolicyUrl": "https://github.com/MediaRyze/shopify-seo-optimizer/blob/main/PRIVACY.md",
+  "supportUrl": "https://github.com/MediaRyze/shopify-seo-optimizer/issues",
+  "documentationUrl": "https://github.com/MediaRyze/shopify-seo-optimizer#readme",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "shopify",
+    "shopify-seo",
+    "product-descriptions",
+    "meta-descriptions",
+    "collection-pages",
+    "duplicate-content",
+    "search-console"
+  ],
+  "skills": "./skills"
+}
